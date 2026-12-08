@@ -420,12 +420,6 @@ a {
 .catalog-grid .product-photo {
     height: 260px;
 }
-.product-card {
-    transition: transform 0.2s ease;
-}
-.product-card:hover {
-    transform: translateY(-4px);
-}
 .catalog-note {
     padding: 14px 18px;
     border-left: 3px solid #D99A55;
