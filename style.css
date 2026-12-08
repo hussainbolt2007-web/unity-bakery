@@ -410,3 +410,32 @@ a {
         padding: 55px 0;
     }
 }
+
+/* Product photography */
+.product-photo {
+    display: block;
+    width: 100%;
+    height: 225px;
+}
+.catalog-grid .product-photo {
+    height: 260px;
+}
+.product-card {
+    transition: transform 0.2s ease;
+}
+.product-card:hover {
+    transform: translateY(-4px);
+}
+.catalog-note {
+    padding: 14px 18px;
+    border-left: 3px solid #D99A55;
+    background: #F3E5D4;
+}
+@media (max-width: 700px) {
+    .product-photo {
+        height: 230px;
+    }
+    .catalog-grid .product-photo {
+        height: 230px;
+    }
+}
